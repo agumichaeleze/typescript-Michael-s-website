@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* ===================== TEXT ===================== */
+    --color-text: 222 60% 12%;
+    --color-text-muted: 222 20% 35%;
+
+    /* ===================== BACKGROUND ===================== */
+    --color-bg: 0 0% 100%;
+    --color-bg-muted: 222 33% 96%;
+
+    /* ===================== BORDERS ===================== */
+    --color-border: 222 20% 85%;
+
+    /* ===================== PRIMARY (RED) ===================== */
+    --color-primary: 350 80% 48%;            /* #DD183B */
+    --color-primary-hover: 350 80% 42%;
+    --color-primary-foreground: 0 0% 100%;
+
+    /* ===================== SECONDARY ===================== */
+    --color-secondary: 262 45% 52%;
+    --color-secondary-hover: 262 45% 46%;
+    --color-secondary-foreground: 0 0% 100%;
+
+    /* ===================== ACCENT (PEACH) ===================== */
+    --color-accent: 18 100% 87%;              /* #ffd1bf */
+    --color-accent-muted: 18 100% 92%;
+  }
+
+  .dark {
+    /* ===================== TEXT ===================== */
+    --color-text: 222 40% 96%;
+    --color-text-muted: 222 20% 75%;
+
+    /* ===================== BACKGROUND ===================== */
+    --color-bg: 222 40% 6%;
+    --color-bg-muted: 222 25% 12%;
+
+    /* ===================== BORDERS ===================== */
+    --color-border: 222 20% 25%;
+
+    /* ===================== PRIMARY (RED DARK) ===================== */
+    --color-primary: 350 85% 60%;
+    --color-primary-hover: 350 85% 65%;
+    --color-primary-foreground: 0 0% 100%;
+
+    /* ===================== SECONDARY ===================== */
+    --color-secondary: 262 45% 58%;
+    --color-secondary-hover: 262 45% 63%;
+    --color-secondary-foreground: 0 0% 100%;
+
+    /* ===================== ACCENT (PEACH DARK) ===================== */
+    --color-accent: 18 65% 35%;
+    --color-accent-muted: 18 55% 28%;
+  }
+  
+
+  /* ===================== GLOBAL BODY ===================== */
+  body {
+    @apply transition-colors duration-300 ease-in-out;
+    background-color: hsl(var(--color-bg-muted));
+    color: hsl(var(--color-text));
+  }
+}
+
+@layer utilities {
+  /* ===================== LAYOUT ===================== */
+  .container {
+    @apply max-w-7xl mx-auto px-4;
+  }
+
+  .section-padding {
+    @apply py-16;
+  }
+
+  /* ===================== BACKGROUNDS ===================== */
+  .bg-base {
+    background-color: hsl(var(--color-bg));
+  }
+
+  .bg-muted {
+    background-color: hsl(var(--color-bg-muted));
+  }
+
+  .bg-primary {
+    background-color: hsl(var(--color-primary));
+  }
+
+  .bg-accent {
+    background-color: hsl(var(--color-accent));
+  }
+
+  .bg-accent-muted {
+    background-color: hsl(var(--color-accent-muted));
+  }
+
+  /* ===================== TEXT ===================== */
+  .text-base {
+    color: hsl(var(--color-text));
+  }
+
+  .text-muted {
+    color: hsl(var(--color-text-muted));
+  }
+
+  .text-primary-foreground {
+    color: hsl(var(--color-primary-foreground));
+  }
+
+  /* ===================== BORDERS ===================== */
+  .border-color {
+    border-color: hsl(var(--color-border));
+  }
+}
